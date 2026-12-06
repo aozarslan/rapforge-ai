@@ -11,3 +11,7 @@ node_modules/
 .next/
 .claude/worktrees/
 _last_beatmap.json
+
+# analysed beats (include lyrics) and downloaded audio are generated locally
+library/
+downloads/

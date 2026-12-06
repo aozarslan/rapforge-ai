@@ -1,5 +1,7 @@
 # rapforge
 
+> **English:** rapforge analyses a beat (YouTube link) — BPM, bar structure, kick/snare pattern and sections — then checks whether a lyric line fits that grid (syllable-aware) and generates grid-fitting Turkish rap lyrics with Claude or OpenAI.
+
 Beat analiz + Türkçe rap sözü uydurma sistemi.
 
 Bir beat'i (YouTube linki) analiz eder; BPM, bar yapısı, kick/snare pattern'i ve
